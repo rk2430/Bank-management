@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Withdraw</title>
+
+   <!-- Withdraw CSS -->
+   <link rel="stylesheet" href="{{ url_for('static', filename='withdraw.css') }}">
+</head>
+<body>
+
+   <div class="withdraw-container">
+      <h2>Withdraw Money</h2>
+
+      <form method="POST">
+         <label>Enter Amount</label>
+         <input type="number" name="amount" required>
+
+         <button type="submit">Withdraw</button>
+      </form>
+
+      {% if msg %}
+         <p class="withdraw-msg">{{ msg }}</p>
+      {% endif %}
+
+      <a href="/dashboard">Back to Dashboard</a>
+   </div>
+
+</body>
+</html>

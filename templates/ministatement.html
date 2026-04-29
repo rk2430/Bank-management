@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Statement</title>
+
+    <!-- Mini Statement CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='ministatement.css') }}">
+</head>
+<body>
+
+<div class="statement-container">
+    <h2>Mini Statement</h2>
+
+    {% if transactions and transactions|length > 0 %}
+        <table class="statement-table">
+            <tr>
+                <th>Transaction Type</th>
+                <th>Amount</th>
+            </tr>
+
+            {% for txn in transactions %}
+            <tr>
+                <td>{{ txn[0] }}</td>
+
+                {% if txn[1] > 0 %}
+                    <td class="credit">+ ₹{{ txn[1] }}</td>
+                {% else %}
+                    <td class="debit">- ₹{{ txn[1]|abs }}</td>
+                {% endif %}
+            </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p style="text-align:center; margin-top:20px;">
+            No transactions available
+        </p>
+    {% endif %}
+
+    <div class="statement-footer">
+        <a href="/dashboard">Back to Dashboard</a>
+    </div>
+</div>
+
+</body>
+</html>

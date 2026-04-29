@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Deposit</title>
+
+   <!-- Deposit CSS -->
+   <link rel="stylesheet" href="{{ url_for('static', filename='deposit.css') }}">
+</head>
+<body>
+
+   <div class="deposit-container">
+      <h2>Deposit Money</h2>
+
+      <form method="POST">
+         <label>Enter Amount</label>
+         <input type="number" name="amount" required>
+
+         <button type="submit">Deposit</button>
+      </form>
+
+      {% if msg %}
+         <p class="deposit-msg">{{ msg }}</p>
+      {% endif %}
+
+      <a href="/dashboard">Back to Dashboard</a>
+   </div>
+
+</body>
+</html>

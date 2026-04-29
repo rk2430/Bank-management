@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Login</title>
+
+   <!-- Login CSS -->
+   <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+<body>
+
+   <div class="login-container">
+      <h3>Login Page</h3>
+
+      {% if msg %}
+         <p class="login-msg">{{ msg }}</p>
+      {% endif %}
+
+      <form method="POST" action="{{ url_for('login') }}">
+         <label>Username</label>
+         <input type="text" name="username" required>
+
+         <label>Password</label>
+         <input type="password" name="password" required>
+
+         <button type="submit">Login</button>
+      </form>
+
+      <div class="login-footer">
+         Secure Banking Portal
+      </div>
+   </div>
+
+</body>
+</html>

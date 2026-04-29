@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Dashboard</title>
+
+   <!-- Dashboard CSS -->
+   <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+<body>
+
+   <div class="dashboard-container">
+      <h2>Dashboard</h2>
+
+      <div class="dashboard-menu">
+         <a href="/balance">Balance</a>
+         <a href="/withdraw">Withdraw</a>
+         <a href="/deposit">Deposit</a>
+         <a href="/transfer">Transfer</a>
+         <a href="/ministatement">Mini Statement</a>
+         <a href="/logout">Logout</a>
+      </div>
+
+      <div class="dashboard-footer">
+         Welcome to your banking dashboard.
+      </div>
+   </div>
+
+</body>
+</html>
