@@ -1,0 +1,13 @@
+Flask
+your_project/
+│
+├── app.py
+├── templates/
+│   ├── home.html
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── balance.html
+│   ├── withdraw.html
+│   ├── deposit.html
+│   ├── transfer.html
+│   ├── ministatement.html
