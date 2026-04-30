@@ -1,7 +1,8 @@
 Flask
-your_project/
+project/
 │
 ├── app.py
+│
 ├── templates/
 │   ├── home.html
 │   ├── login.html
@@ -11,3 +12,13 @@ your_project/
 │   ├── deposit.html
 │   ├── transfer.html
 │   ├── ministatement.html
+│
+├── static/
+│   ├── home.css
+│   ├── login.css
+│   ├── dashboard.css
+│   ├── balance.css
+│   ├── withdraw.css
+│   ├── deposit.css
+│   ├── transfer.css
+│   ├── ministatement.css
