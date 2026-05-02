@@ -1,97 +1,26 @@
-/* Reset */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-/* Page background */
 body {
-    background: linear-gradient(135deg, #7b4397, #dc2430);
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    background: #f4f7fa;
+    font-family: 'Segoe UI';
 }
-
-/* Transfer container */
 .transfer-container {
-    background-color: #ffffff;
-    width: 400px;
-    padding: 35px 40px;
-    border-radius: 14px;
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
-    text-align: center;
+    width: 340px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
 }
-
-/* Title */
-.transfer-container h2 {
-    color: #6a1b9a;
-    margin-bottom: 20px;
-}
-
-/* Label */
-.transfer-container label {
-    display: block;
-    text-align: left;
-    font-size: 14px;
-    margin-bottom: 6px;
-    color: #444;
-}
-
-/* Input */
-.transfer-container input,
-.transfer-container select {
+select, input {
     width: 100%;
     padding: 10px;
-    margin-bottom: 18px;
-    border-radius: 6px;
-    border: 1px solid #ccc;
-    font-size: 14px;
+    margin: 10px 0;
 }
-
-/* Focus effect */
-.transfer-container input:focus,
-.transfer-container select:focus {
-    outline: none;
-    border-color: #6a1b9a;
-}
-
-/* Transfer button */
-.transfer-container button {
+button {
     width: 100%;
-    padding: 12px;
-    background-color: #6a1b9a;
-    color: #ffffff;
+    padding: 10px;
+    background: #6f42c1;
+    color: white;
     border: none;
-    border-radius: 6px;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s ease;
 }
-
-/* Hover effect */
-.transfer-container button:hover {
-    background-color: #4a148c;
-}
-
-/* Message */
 .transfer-msg {
-    margin-top: 15px;
-    font-size: 14px;
-    color: #444;
-}
-
-/* Back link */
-.transfer-container a {
-    display: inline-block;
-    margin-top: 20px;
-    text-decoration: none;
-    font-size: 14px;
-    color: #6a1b9a;
-}
-
-.transfer-container a:hover {
-    text-decoration: underline;
+    color: green;
 }
