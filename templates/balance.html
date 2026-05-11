@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Balance</title>
-
-   <!-- Link CSS -->
-   <link rel="stylesheet" href="{{ url_for('static', filename='balance.css') }}">
+    <title>Balance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='balance.css') }}">
 </head>
 <body>
 
-   <div class="balance-container">
-      <h2>Your Current Balance</h2>
-      <div class="balance-amount">₹ {{ current_balance }}</div>
-      <a href="/dashboard">Back to Dashboard</a>
-   </div>
+<div class="container">
+    <h1>Current Balance</h1>
+
+    <div class="balance">
+        ₹ {{ current_balance }}
+    </div>
+
+    <a href="/dashboard">Back</a>
+</div>
 
 </body>
 </html>

@@ -1,39 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Transfer</title>
-
-   <!-- Transfer CSS -->
-   <link rel="stylesheet" href="{{ url_for('static', filename='transfer.css') }}">
+    <title>Transfer Money</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='transfer.css') }}">
 </head>
 <body>
 
-   <div class="transfer-container">
-      <h2>Transfer Money</h2>
+<div class="container">
 
-      <form method="POST">
-         <label>Select User</label>
-         <select name="to_user" required>
-            <option value="">-- Select User --</option>
-            <option value="rajesh">Rajesh</option>
-            <option value="nitish">Nitish</option>
-            <option value="ravi">Ravi</option>
-         </select>
+    <h1>Transfer Money</h1>
 
-         <label>Enter Amount</label>
-         <input type="number" name="amount" required>
+    <form method="POST">
 
-         <button type="submit">Transfer</button>
-      </form>
+        <input type="text"
+               name="to_user"
+               placeholder="Receiver Username"
+               required>
 
-      {% if msg %}
-         <p class="transfer-msg">{{ msg }}</p>
-      {% endif %}
+        <input type="number"
+               name="amount"
+               placeholder="Enter Amount"
+               required>
 
-      <a href="/dashboard">Back to Dashboard</a>
-   </div>
+        <button type="submit">
+            Transfer
+        </button>
+
+    </form>
+
+    <p class="msg">{{ msg }}</p>
+
+    <a href="/dashboard" class="back-btn">
+        Back to Dashboard
+    </a>
+
+</div>
 
 </body>
 </html>

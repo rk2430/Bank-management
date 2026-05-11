@@ -1,26 +1,55 @@
-body {
-    background: #f5f7fa;
-    font-family: 'Segoe UI';
+body{
+    margin:0;
+    font-family:Poppins;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    padding:40px;
 }
-.dashboard-container {
-    text-align: center;
-    margin-top: 60px;
+
+h1{
+    text-align:center;
+    margin-bottom:40px;
 }
-.dashboard-menu a {
-    display: block;
-    margin: 12px auto;
-    width: 220px;
-    padding: 12px;
-    border-radius: 8px;
-    background: linear-gradient(135deg, #0072ff, #00c6ff);
-    color: white;
-    text-decoration: none;
-    font-weight: 500;
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
 }
-.dashboard-menu a:hover {
-    transform: scale(1.05);
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.3s;
+    animation:slideUp 1s ease;
 }
-.dashboard-footer {
-    margin-top: 20px;
-    color: #777;
+
+.card:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,0.15);
+}
+
+.card a{
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+}
+
+.logout{
+    text-align:center;
+    margin-top:40px;
+}
+
+.logout a{
+    color:#f87171;
+    text-decoration:none;
+}
+
+@keyframes slideUp{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
 }

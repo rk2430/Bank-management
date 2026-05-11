@@ -1,26 +1,89 @@
-body {
-    background: #f4f7fa;
-    font-family: 'Segoe UI';
+body{
+    margin:0;
+    padding:0;
+    font-family:Poppins;
+    background:linear-gradient(135deg,#0f172a,#4c1d95);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
-.transfer-container {
-    width: 340px;
-    margin: 100px auto;
-    padding: 20px;
-    background: white;
-    border-radius: 10px;
+
+.container{
+    width:400px;
+    padding:40px;
+    border-radius:24px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    color:white;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    animation:slideUp 1s ease;
 }
-select, input {
-    width: 100%;
-    padding: 10px;
-    margin: 10px 0;
+
+h1{
+    margin-bottom:25px;
 }
-button {
-    width: 100%;
-    padding: 10px;
-    background: #6f42c1;
-    color: white;
-    border: none;
+
+input{
+    width:100%;
+    padding:15px;
+    margin:14px 0;
+    border:none;
+    border-radius:12px;
+    background:rgba(255,255,255,0.15);
+    color:white;
+    outline:none;
 }
-.transfer-msg {
-    color: green;
+
+input::placeholder{
+    color:#ddd;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(45deg,#8b5cf6,#7c3aed);
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(139,92,246,0.4);
+}
+
+.msg{
+    margin-top:15px;
+    color:#facc15;
+    font-weight:bold;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    color:white;
+    background:#2563eb;
+    padding:12px 20px;
+    border-radius:10px;
+}
+
+.back-btn:hover{
+    background:#38bdf8;
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
 }

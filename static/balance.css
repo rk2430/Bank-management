@@ -1,13 +1,36 @@
-body {
-    background: #f4f7fa;
-    font-family: 'Segoe UI';
-    text-align: center;
+body{
+    margin:0;
+    font-family:Poppins;
+    background:linear-gradient(135deg,#1e3a8a,#0f172a);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
 }
-.balance-container {
-    margin-top: 120px;
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    animation:zoom 1s ease;
 }
-.balance-amount {
-    font-size: 42px;
-    font-weight: bold;
-    color: #28a745;
+
+.balance{
+    font-size:45px;
+    color:#16a34a;
+    margin:20px 0;
+}
+
+a{
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+}
+
+@keyframes zoom{
+    from{transform:scale(0.7);}
+    to{transform:scale(1);}
 }

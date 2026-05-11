@@ -1,39 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mini Statement</title>
-
-    <link rel="stylesheet" href="{{ url_for('static', filename='ministatement.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='mini_statement.css') }}">
 </head>
 <body>
 
-<div class="statement-container">
-    <h2>Mini Statement</h2>
+<div class="container">
+
+    <h1>Mini Statement</h1>
 
     <table>
-        <thead>
-            <tr>
-                <th>Date</th>
-                <th>Type</th>
-                <th>Amount (₹)</th>
-                <th>Balance (₹)</th>
-            </tr>
-        </thead>
-        <tbody>
-            {% for tx in transactions %}
-            <tr>
-                <td>{{ tx.date }}</td>
-                <td>{{ tx.type }}</td>
-                <td>{{ tx.amount }}</td>
-                <td>{{ tx.balance }}</td>
-            </tr>
-            {% endfor %}
-        </tbody>
+
+        <tr>
+            <th>Type</th>
+            <th>Amount</th>
+            <th>Balance</th>
+            <th>Date</th>
+        </tr>
+
+        {% for t in transactions %}
+
+        <tr>
+            <td>{{ t.type }}</td>
+            <td>₹{{ t.amount }}</td>
+            <td>₹{{ t.balance }}</td>
+            <td>{{ t.date }}</td>
+        </tr>
+
+        {% endfor %}
+
     </table>
 
-    <a href="/dashboard" class="back-btn">Back to Dashboard</a>
+    <a href="/dashboard" class="back-btn">
+        Back to Dashboard
+    </a>
+
 </div>
 
 </body>
